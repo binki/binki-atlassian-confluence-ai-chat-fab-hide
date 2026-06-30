@@ -8,7 +8,7 @@
 (async () => {
   const style = document.createElement('style');
   style.textContent = `/* This is just the Rovo AI button since the entire FAB container is used by core Confluence functionality. */
-  #rovo-button-onboarding-spotlight + div {
+  div[data-spotlight-target=rovo-ai-button] {
     display: none;
   }
   `;
