@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name binki-atlassian-confluence-ai-chat-fab-hide
-// @version 1.0.0
+// @version 1.0.1
 // @homepageURL https://github.com/binki/binki-atlassian-confluence-ai-chat-fab-hide
 // @match https://*.atlassian.net/*
 // ==/UserScript==
